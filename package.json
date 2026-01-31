@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.io/simhadharj-collab/project5",
+"homepage": "https://simhadharj-collab.github.io/project5A",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
